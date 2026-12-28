@@ -24,7 +24,7 @@
 *(Questions will be populated here as lectures, notes, and syllabus units are logged. Topics emphasized repeatedly by faculty in class are marked 🔥.)*
 
 ### 1. Web Technologies
-- *Pending classroom notes & syllabus.*
+- *(Lab Exp 1 — 2026-12-28)*: Web Browser definition & components (Address Bar/URL, Bookmarks, Downloads, Viewport, DevTools/Inspect), `Copy link address` vs `Copy image address`, browser shortcuts (`Ctrl+D`, `Ctrl+J`, `F12`). *(See [Web Technologies Lab](labs/web-technologies-lab.md))*
 
 ### 2. Object Oriented Programming using Java
 - *Pending classroom notes & syllabus.*
