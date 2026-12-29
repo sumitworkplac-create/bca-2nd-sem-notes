@@ -8,7 +8,7 @@
 
 | Subject | Syllabus Added? | Units Covered | Midterm Prep Status | High-Priority Topics |
 |---------|-----------------|---------------|---------------------|----------------------|
-| [Web Technologies](subjects/web-technologies.md) | ⏳ Pending | 0 | Not Started | *Awaiting syllabus & class notes* |
+| [Web Technologies](subjects/web-technologies.md) | ⏳ Pending | Intro (Unit 1 started) | 🟡 In Progress | Web Tech, Internet vs WWW, Domains, Browsers, Web Server, Full Forms |
 | [OOP using Java](subjects/oop-using-java.md) | ⏳ Pending | 0 | Not Started | *Awaiting syllabus & class notes* |
 | [Computer Architecture](subjects/computer-architecture.md) | ⏳ Pending | 0 | Not Started | *Awaiting syllabus & class notes* |
 | [Operating Systems](subjects/operating-systems.md) | ⏳ Pending | 0 | Not Started | *Awaiting syllabus & class notes* |
@@ -25,6 +25,11 @@
 
 ### 1. Web Technologies
 - *(Lab Exp 1 — 2026-12-28)*: Web Browser definition & components (Address Bar/URL, Bookmarks, Downloads, Viewport, DevTools/Inspect), `Copy link address` vs `Copy image address`, browser shortcuts (`Ctrl+D`, `Ctrl+J`, `F12`). *(See [Web Technologies Lab](labs/web-technologies-lab.md))*
+- *(Theory — 2026-12-29)*:
+  - Define Web Technology; full forms of HTML, CSS, PHP, HTTP, WWW.
+  - Internet & its features; Internet vs. WWW.
+  - Website & Domain extensions (`.in`, `.com`, `.org`, `.edu`).
+  - Web Browser vs. Web Server (e.g., Apache HTTP Server). *(See [Web Technologies](subjects/web-technologies.md))*
 
 ### 2. Object Oriented Programming using Java
 - *Pending classroom notes & syllabus.*
